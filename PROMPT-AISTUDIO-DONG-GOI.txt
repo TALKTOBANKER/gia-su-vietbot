@@ -1,0 +1,16 @@
+Đóng gói app Android riêng "Gia Sư VietBot" từ repo này. Đọc README.md và DAC-TA-GIA-SU-VIETBOT.md trước khi làm. Không Publish, build xong báo kết quả, chị tự xuất bản.
+
+PHẠM VI DUY NHẤT: chỉ vai trò môn học + hỏi bài thầy Toto (VietBot). Trang chủ chọn lớp/môn, nút Hỏi bài thầy Toto, khung hỏi bài gõ chữ + chụp/chọn ảnh JPEG/PNG tự nén dưới 1 MiB + gọi thoại khi VietBot hỗ trợ. Thầy giảng từng bước, tuyệt đối không bài/câu/số mẫu.
+
+CẤM LẪN: không Titi, không Gemini/API key Gemini/titi-proxy/khung chat Gemini; không Mini Game; không Quản lý giờ học/PIN/mã gia đình; không đăng nhập/thông báo; không ghi chú MCP/token/kỹ thuật trên giao diện.
+
+VIETBOT CHƯA NỐI: chờ link product chính thức + token nhúng Cách 2 đúng Agent Thầy Toto/thiết bị/domain product. Chưa có token thì app hiện "Đang kết nối VietBot", nói rõ chưa nối, cấm trả lời giả, cấm dùng Gemini thay. Không token/key/mật khẩu trong repo/app/log. Người dùng không đăng nhập VietBot.
+
+CHỈ BỌC, KHÔNG CAN THIỆP: khóa cứng màu UI/logo logo.png/bố cục/font theo đặc tả, ép chế độ sáng cố định tắt dark mode, icon đúng logo, nút to không bị thanh hệ thống che, chữ không cắt/tràn ngang dọc/ngang.
+
+KHOAN KHÓA GIÁ: bản test mở hết, không giá/khóa tính năng, không hộp thanh toán giả/mở khóa giả. Cài đặt chỉ vai trò lớp/môn + gói phí.
+
+KỸ THUẬT: targetSdk API 35+ ưu tiên 36, minSdk 24, nativeDebugSymbolLevel FULL + mapping.txt/debug symbols kèm AAB, R8 keep cầu nối, lỗi mạng/ảnh lớn báo tiếng Việt trong app tuyệt đối không crash/văng, chỉ báo đã gửi khi VietBot xác nhận thật.
+
+TEST RELEASE MÁY THẬT: mở app, chọn lớp/môn, hỏi chữ, gửi ảnh lớn tự nén dưới 1 MiB, gọi thoại + phụ đề, mất mạng không văng, Back, máy chế độ tối vẫn nền sáng. Chưa nối VietBot product thì báo thẳng chưa test được hỏi bài thật, không báo đạt giả.
+Xuất AAB + APK debug + mapping + debug symbols, báo package/version/targetSdk/dung lượng/kết quả test từng mục. Không Publish.
