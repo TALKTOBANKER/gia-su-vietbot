@@ -23,3 +23,10 @@ App riêng tách từ Gia Sư AI Mini Cho Bé theo chốt chị 01/01/2027: **ch
 
 ## Đóng gói
 Aistudio chỉ bọc, không can thiệp: xem `PROMPT-AISTUDIO-DONG-GOI.txt`. Đặc tả khóa: `DAC-TA-GIA-SU-VIETBOT.md`. Khoan khóa giá, không Publish, chị tự xuất bản sau test máy thật. Repo Public khi chị chốt đưa Aistudio; app xuất bản xong chuyển Private ngay.
+
+## MCP slide/game
+- MCP slide/game nằm ở repo riêng: https://github.com/TALKTOBANKER/gia-su-slide-game-mcp (Public).
+- Hướng dẫn gắn MCP vào Vietbot: xem `MCP-SLIDE-GAME.md` trong repo này.
+- Tools: `slide_deck` (bộ slide JSON: title, subtitle, bullets, note, emoji, layout), `game_quiz` (trắc nghiệm 2-4 đáp án + giải thích), `game_match`, `game_order`, `game_memory`.
+- MCP chạy trên Cloudflare Worker (Streamable HTTP, JSON-RPC), không chứa token/key; chỉ trả JSON slide/game cho agent, không tự sinh nội dung.
+- MCP/token/kỹ thuật không hiện trên giao diện app gia sư.
