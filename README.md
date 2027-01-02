@@ -22,6 +22,6 @@ App riêng tách từ Gia Sư AI Mini Cho Bé theo chốt chị 01/01/2027: **ch
 ## MCP slide/game
 - MCP slide/game nằm ở repo riêng (Public): https://github.com/TALKTOBANKER/gia-su-slide-game-mcp
 - Hướng dẫn gắn MCP vào Vietbot: xem `MCP-SLIDE-GAME.md` trong repo này.
-- Tools: `tao_slide_hoc_tap` (sinh slide bài học), `tao_game_hoc_tap` (sinh game học tập).
+- Tools: `tao_slide_hoc_tap` (sinh slide bài học), `tao_mini_game_hoc_tap` (sinh mini game học tập), `huong_dan_slide_game` (hướng dẫn dùng slide/game).
 - Endpoint MCP: `POST /mcp` (JSON-RPC 2.0) trên Cloudflare Worker; kiểm tra sống: `GET /health`.
 - Token MCP (nếu bật) đặt ở secret phía Worker/Vietbot, không ghi trong repo và không hiện trên giao diện app gia sư.
